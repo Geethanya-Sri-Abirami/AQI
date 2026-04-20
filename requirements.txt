@@ -1,1 +1,11 @@
-ECHO is on.
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+folium
+streamlit-folium
+geocoder
+streamlit-autorefresh
+requests
+PyYAML
